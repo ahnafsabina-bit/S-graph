@@ -1,0 +1,6 @@
+{
+  "name": "Scientific Diagram Generator",
+  "description": "Generate clean, labeled scientific diagrams using AI for biology, physics, chemistry, and math topics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
